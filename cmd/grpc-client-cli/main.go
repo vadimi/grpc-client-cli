@@ -14,7 +14,7 @@ import (
 )
 
 const (
-	appVersion = "1.25.1"
+	appVersion = "1.25.2"
 )
 
 func main() {
